@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-27T22:33:09Z",
+  "updatedAt": "2026-12-27T22:54:50Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
@@ -4579,6 +4579,271 @@
           "y": 0.6681,
           "radius": 0.075,
           "iconPath": "scenes/crop_hidden_yuzen_kanal_carsisi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_agac_evi",
+      "mode": "spot_difference",
+      "theme": "surprise",
+      "title": "Ağaç Evi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/agac_evi_a.jpg",
+      "imageB": "scenes/agac_evi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Detay 1",
+          "x": 0.2932,
+          "y": 0.3996,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_agac_evi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Detay 2",
+          "x": 0.6972,
+          "y": 0.7658,
+          "radius": 0.091,
+          "layerPath": "scenes/layer_diff_agac_evi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Detay 3",
+          "x": 0.2875,
+          "y": 0.7385,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_agac_evi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Detay 4",
+          "x": 0.6924,
+          "y": 0.557,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_agac_evi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Detay 5",
+          "x": 0.4371,
+          "y": 0.8681,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_agac_evi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_akdeniz_avlusu",
+      "mode": "spot_difference",
+      "theme": "surprise",
+      "title": "Akdeniz Avlusu",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/akdeniz_avlusu_a.jpg",
+      "imageB": "scenes/akdeniz_avlusu_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Detay 1",
+          "x": 0.4029,
+          "y": 0.4441,
+          "radius": 0.08,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Detay 2",
+          "x": 0.6544,
+          "y": 0.4447,
+          "radius": 0.075,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Detay 3",
+          "x": 0.7331,
+          "y": 0.8066,
+          "radius": 0.092,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Detay 4",
+          "x": 0.24,
+          "y": 0.6949,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Detay 5",
+          "x": 0.757,
+          "y": 0.615,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_antik_yazi_masasi",
+      "mode": "spot_difference",
+      "theme": "surprise",
+      "title": "Antik Yazı Masası",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/antik_yazi_masasi_a.jpg",
+      "imageB": "scenes/antik_yazi_masasi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Detay 1",
+          "x": 0.4983,
+          "y": 0.8431,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_antik_yazi_masasi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Detay 2",
+          "x": 0.3042,
+          "y": 0.8058,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_antik_yazi_masasi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Detay 3",
+          "x": 0.2066,
+          "y": 0.458,
+          "radius": 0.074,
+          "layerPath": "scenes/layer_diff_antik_yazi_masasi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Detay 4",
+          "x": 0.3021,
+          "y": 0.6135,
+          "radius": 0.08,
+          "layerPath": "scenes/layer_diff_antik_yazi_masasi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Detay 5",
+          "x": 0.6926,
+          "y": 0.5808,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_antik_yazi_masasi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_antique_01_a",
+      "mode": "spot_difference",
+      "theme": "surprise",
+      "title": "Antique 01 A",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "imageA": "scenes/antique_01_a_a.jpg",
+      "imageB": "scenes/antique_01_a_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Detay 1",
+          "x": 0.8416,
+          "y": 0.273,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_antique_01_a_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Detay 2",
+          "x": 0.427,
+          "y": 0.2339,
+          "radius": 0.075,
+          "layerPath": "scenes/layer_diff_antique_01_a_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Detay 3",
+          "x": 0.794,
+          "y": 0.7219,
+          "radius": 0.089,
+          "layerPath": "scenes/layer_diff_antique_01_a_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Detay 4",
+          "x": 0.5059,
+          "y": 0.6357,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_antique_01_a_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Detay 5",
+          "x": 0.6514,
+          "y": 0.4157,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_antique_01_a_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_bahcivan_kulubesi",
+      "mode": "spot_difference",
+      "theme": "surprise",
+      "title": "Bahçıvan Kulübesi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/bahcivan_kulubesi_a.jpg",
+      "imageB": "scenes/bahcivan_kulubesi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Detay 1",
+          "x": 0.3407,
+          "y": 0.6915,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bahcivan_kulubesi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Detay 2",
+          "x": 0.1968,
+          "y": 0.5044,
+          "radius": 0.071,
+          "layerPath": "scenes/layer_diff_bahcivan_kulubesi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Detay 3",
+          "x": 0.7702,
+          "y": 0.7715,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bahcivan_kulubesi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Detay 4",
+          "x": 0.5198,
+          "y": 0.4474,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bahcivan_kulubesi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Detay 5",
+          "x": 0.5137,
+          "y": 0.1912,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bahcivan_kulubesi_5.webp"
         }
       ]
     }
