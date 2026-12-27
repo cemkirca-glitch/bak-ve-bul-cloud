@@ -2,9 +2,4585 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-27T17:52:35Z",
+  "updatedAt": "2026-12-27T22:33:09Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
-  "scenes": []
+  "scenes": [
+    {
+      "id": "cloud_hidden_agac_evi",
+      "mode": "hidden_object",
+      "title": "Ağaç Evi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_agac_evi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2883,
+          "y": 0.2625,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_agac_evi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4656,
+          "y": 0.275,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_agac_evi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7055,
+          "y": 0.2625,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_agac_evi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3094,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_agac_evi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.557,
+          "y": 0.5653,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_agac_evi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7797,
+          "y": 0.6208,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_agac_evi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_akdeniz_avlusu",
+      "mode": "hidden_object",
+      "title": "Akdeniz Avlusu",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_akdeniz_avlusu_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2164,
+          "y": 0.1903,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_akdeniz_avlusu_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3797,
+          "y": 0.2306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_akdeniz_avlusu_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.1389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_akdeniz_avlusu_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1531,
+          "y": 0.6417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_akdeniz_avlusu_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4672,
+          "y": 0.7556,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_akdeniz_avlusu_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.8111,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_akdeniz_avlusu_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_antik_yazi_masasi",
+      "mode": "hidden_object",
+      "title": "Antik Yazı Masası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_antik_yazi_masasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2805,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antik_yazi_masasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4547,
+          "y": 0.4569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antik_yazi_masasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7359,
+          "y": 0.4458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antik_yazi_masasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1961,
+          "y": 0.7042,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antik_yazi_masasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5016,
+          "y": 0.7319,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antik_yazi_masasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6508,
+          "y": 0.8347,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antik_yazi_masasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_antique_01",
+      "mode": "hidden_object",
+      "title": "Antika Çarşı Köşesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_antique_01_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3406,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antique_01_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4052,
+          "y": 0.2694,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antique_01_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8417,
+          "y": 0.2986,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antique_01_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2115,
+          "y": 0.7417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antique_01_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4219,
+          "y": 0.675,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antique_01_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8885,
+          "y": 0.5639,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_antique_01_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_bahcivan_kulubesi",
+      "mode": "hidden_object",
+      "title": "Bahçıvan Kulübesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_bahcivan_kulubesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3492,
+          "y": 0.3931,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bahcivan_kulubesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5336,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bahcivan_kulubesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bahcivan_kulubesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3352,
+          "y": 0.625,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bahcivan_kulubesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4227,
+          "y": 0.6486,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bahcivan_kulubesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8297,
+          "y": 0.5653,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bahcivan_kulubesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_bakery_01",
+      "mode": "hidden_object",
+      "title": "Sıcak Taş Fırın",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_bakery_01_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2594,
+          "y": 0.2806,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakery_01_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.6177,
+          "y": 0.4542,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakery_01_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6562,
+          "y": 0.4389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakery_01_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.349,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakery_01_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.6104,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakery_01_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7292,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakery_01_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_bakirci_dukkani",
+      "mode": "hidden_object",
+      "title": "Bakırcı Dükkânı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_bakirci_dukkani_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1781,
+          "y": 0.375,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakirci_dukkani_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3852,
+          "y": 0.4181,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakirci_dukkani_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.2819,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakirci_dukkani_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1945,
+          "y": 0.6,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakirci_dukkani_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.3797,
+          "y": 0.7333,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakirci_dukkani_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6609,
+          "y": 0.7056,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bakirci_dukkani_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_balmumu_mum_atolyesi",
+      "mode": "hidden_object",
+      "title": "Balmumu Mum Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_balmumu_mum_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.325,
+          "y": 0.4556,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_balmumu_mum_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.6023,
+          "y": 0.4417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_balmumu_mum_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7711,
+          "y": 0.3792,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_balmumu_mum_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1094,
+          "y": 0.7236,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_balmumu_mum_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5336,
+          "y": 0.7111,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_balmumu_mum_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7422,
+          "y": 0.7264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_balmumu_mum_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_baski_ciltleme_atolyesi",
+      "mode": "hidden_object",
+      "title": "Baskı ve Ciltleme Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_baski_ciltleme_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1266,
+          "y": 0.3306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_baski_ciltleme_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4289,
+          "y": 0.3694,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_baski_ciltleme_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6516,
+          "y": 0.3264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_baski_ciltleme_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2266,
+          "y": 0.6403,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_baski_ciltleme_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4703,
+          "y": 0.6306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_baski_ciltleme_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8195,
+          "y": 0.6167,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_baski_ciltleme_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_bonsai_bahcesi",
+      "mode": "hidden_object",
+      "title": "Bonsai Bahçesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_bonsai_bahcesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1906,
+          "y": 0.1597,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bonsai_bahcesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5242,
+          "y": 0.2181,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bonsai_bahcesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7625,
+          "y": 0.2569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bonsai_bahcesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2602,
+          "y": 0.7208,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bonsai_bahcesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4633,
+          "y": 0.5806,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bonsai_bahcesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7219,
+          "y": 0.7847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bonsai_bahcesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_bookshop_01",
+      "mode": "hidden_object",
+      "title": "Sahaf Kitapçı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_bookshop_01_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2094,
+          "y": 0.4542,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bookshop_01_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5719,
+          "y": 0.2083,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bookshop_01_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6656,
+          "y": 0.2472,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bookshop_01_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3187,
+          "y": 0.6236,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bookshop_01_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.6062,
+          "y": 0.85,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bookshop_01_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8271,
+          "y": 0.6778,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_bookshop_01_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_botanical_01",
+      "mode": "hidden_object",
+      "title": "Botanik Kış Bahçesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_botanical_01_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2385,
+          "y": 0.3708,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_botanical_01_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.424,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_botanical_01_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8052,
+          "y": 0.3972,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_botanical_01_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1885,
+          "y": 0.8014,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_botanical_01_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.549,
+          "y": 0.7458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_botanical_01_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8219,
+          "y": 0.6153,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_botanical_01_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_cam_atolyesi",
+      "mode": "hidden_object",
+      "title": "Cam Üfleme Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_cam_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3117,
+          "y": 0.4347,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cam_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4977,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cam_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8297,
+          "y": 0.3639,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cam_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2422,
+          "y": 0.7111,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cam_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5164,
+          "y": 0.7944,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cam_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.8583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cam_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_cati_bahcesi",
+      "mode": "hidden_object",
+      "title": "Çatı Bahçesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_cati_bahcesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1742,
+          "y": 0.375,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cati_bahcesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.457,
+          "y": 0.3597,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cati_bahcesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7367,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cati_bahcesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1703,
+          "y": 0.6361,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cati_bahcesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5922,
+          "y": 0.8528,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cati_bahcesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7273,
+          "y": 0.5514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_cati_bahcesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_col_vahasi_cadiri",
+      "mode": "hidden_object",
+      "title": "Çöl Vahası Çadırı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_col_vahasi_cadiri_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2984,
+          "y": 0.4,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_col_vahasi_cadiri_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4055,
+          "y": 0.2861,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_col_vahasi_cadiri_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7086,
+          "y": 0.2792,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_col_vahasi_cadiri_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3492,
+          "y": 0.5833,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_col_vahasi_cadiri_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.3797,
+          "y": 0.5819,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_col_vahasi_cadiri_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7008,
+          "y": 0.6139,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_col_vahasi_cadiri_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_deri_atolyesi",
+      "mode": "hidden_object",
+      "title": "Deri İşleme Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_deri_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.157,
+          "y": 0.3972,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_deri_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.6086,
+          "y": 0.3403,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_deri_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7578,
+          "y": 0.4194,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_deri_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1812,
+          "y": 0.6514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_deri_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4109,
+          "y": 0.7847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_deri_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7734,
+          "y": 0.6417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_deri_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_doga_yuruyusu_ekipmanlari",
+      "mode": "hidden_object",
+      "title": "Doğa Yürüyüşü Ekipmanları",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_doga_yuruyusu_ekipmanlari_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2969,
+          "y": 0.1736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_doga_yuruyusu_ekipmanlari_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.443,
+          "y": 0.2889,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_doga_yuruyusu_ekipmanlari_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7234,
+          "y": 0.4042,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_doga_yuruyusu_ekipmanlari_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2273,
+          "y": 0.7472,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_doga_yuruyusu_ekipmanlari_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5461,
+          "y": 0.7042,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_doga_yuruyusu_ekipmanlari_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7766,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_doga_yuruyusu_ekipmanlari_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_ebru_atolyesi",
+      "mode": "hidden_object",
+      "title": "Ebru Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_ebru_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2594,
+          "y": 0.3931,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ebru_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.382,
+          "y": 0.4153,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ebru_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8711,
+          "y": 0.4208,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ebru_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.343,
+          "y": 0.5792,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ebru_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.432,
+          "y": 0.5708,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ebru_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7633,
+          "y": 0.6528,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ebru_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_ege_seramik_dukkani",
+      "mode": "hidden_object",
+      "title": "Ege Seramik Dükkânı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_ege_seramik_dukkani_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2477,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ege_seramik_dukkani_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4211,
+          "y": 0.2875,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ege_seramik_dukkani_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.4208,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ege_seramik_dukkani_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3492,
+          "y": 0.6861,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ege_seramik_dukkani_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4,
+          "y": 0.7583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ege_seramik_dukkani_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7117,
+          "y": 0.6875,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ege_seramik_dukkani_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_fas_terasi",
+      "mode": "hidden_object",
+      "title": "Fas Terası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_fas_terasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3406,
+          "y": 0.2597,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fas_terasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4266,
+          "y": 0.2556,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fas_terasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8289,
+          "y": 0.4,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fas_terasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3242,
+          "y": 0.6208,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fas_terasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.6164,
+          "y": 0.65,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fas_terasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.6847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fas_terasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_fosil_calisma_odasi",
+      "mode": "hidden_object",
+      "title": "Fosil Çalışma Odası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_fosil_calisma_odasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1953,
+          "y": 0.3417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fosil_calisma_odasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4758,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fosil_calisma_odasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7977,
+          "y": 0.1389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fosil_calisma_odasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2719,
+          "y": 0.8,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fosil_calisma_odasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.432,
+          "y": 0.5458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fosil_calisma_odasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6523,
+          "y": 0.6111,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_fosil_calisma_odasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_gol_karavani",
+      "mode": "hidden_object",
+      "title": "Göl Kenarı Karavanı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_gol_karavani_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3422,
+          "y": 0.2889,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gol_karavani_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3977,
+          "y": 0.2264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gol_karavani_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7609,
+          "y": 0.4264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gol_karavani_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2945,
+          "y": 0.5597,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gol_karavani_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.6055,
+          "y": 0.6639,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gol_karavani_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6828,
+          "y": 0.6333,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gol_karavani_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_gozlemevi_odasi",
+      "mode": "hidden_object",
+      "title": "Gözlemevi Odası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_gozlemevi_odasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2703,
+          "y": 0.1389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gozlemevi_odasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4398,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gozlemevi_odasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7453,
+          "y": 0.4569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gozlemevi_odasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3063,
+          "y": 0.7264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gozlemevi_odasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4594,
+          "y": 0.6403,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gozlemevi_odasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6641,
+          "y": 0.7708,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_gozlemevi_odasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_harbor_01",
+      "mode": "hidden_object",
+      "title": "Akdeniz Liman İskelesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_harbor_01_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1323,
+          "y": 0.1889,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_harbor_01_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5417,
+          "y": 0.2542,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_harbor_01_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6917,
+          "y": 0.3236,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_harbor_01_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.349,
+          "y": 0.6514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_harbor_01_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.3885,
+          "y": 0.7042,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_harbor_01_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.5722,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_harbor_01_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_havacilik_atolyesi",
+      "mode": "hidden_object",
+      "title": "Havacılık Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_havacilik_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3141,
+          "y": 0.2444,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_havacilik_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4773,
+          "y": 0.3806,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_havacilik_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7695,
+          "y": 0.3847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_havacilik_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.225,
+          "y": 0.7319,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_havacilik_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5258,
+          "y": 0.7042,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_havacilik_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.7583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_havacilik_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_hidroponik_laboratuvar",
+      "mode": "hidden_object",
+      "title": "Hidroponik Sera",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_hidroponik_laboratuvar_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2383,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_hidroponik_laboratuvar_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4484,
+          "y": 0.4417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_hidroponik_laboratuvar_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8,
+          "y": 0.3083,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_hidroponik_laboratuvar_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2164,
+          "y": 0.5806,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_hidroponik_laboratuvar_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5203,
+          "y": 0.7736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_hidroponik_laboratuvar_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6977,
+          "y": 0.7792,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_hidroponik_laboratuvar_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_ikindi_cayi",
+      "mode": "hidden_object",
+      "title": "İkindi Çayı Sofrası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_ikindi_cayi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3242,
+          "y": 0.4569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ikindi_cayi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4867,
+          "y": 0.4528,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ikindi_cayi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6586,
+          "y": 0.3917,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ikindi_cayi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.343,
+          "y": 0.8389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ikindi_cayi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4773,
+          "y": 0.6861,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ikindi_cayi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7094,
+          "y": 0.8181,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ikindi_cayi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_ipek_dokuma_atolyesi",
+      "mode": "hidden_object",
+      "title": "İpek Dokuma Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_ipek_dokuma_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3398,
+          "y": 0.4542,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ipek_dokuma_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5992,
+          "y": 0.4153,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ipek_dokuma_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.3097,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ipek_dokuma_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3297,
+          "y": 0.5486,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ipek_dokuma_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4867,
+          "y": 0.6653,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ipek_dokuma_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7008,
+          "y": 0.6278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ipek_dokuma_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_italyan_pizza_mutfagi",
+      "mode": "hidden_object",
+      "title": "İtalyan Pizza Mutfağı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_italyan_pizza_mutfagi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1492,
+          "y": 0.4528,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_italyan_pizza_mutfagi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5781,
+          "y": 0.2736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_italyan_pizza_mutfagi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.868,
+          "y": 0.3819,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_italyan_pizza_mutfagi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3203,
+          "y": 0.7403,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_italyan_pizza_mutfagi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5117,
+          "y": 0.6972,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_italyan_pizza_mutfagi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8383,
+          "y": 0.5542,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_italyan_pizza_mutfagi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_japon_sofrasi",
+      "mode": "hidden_object",
+      "title": "Japon Sofrası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_japon_sofrasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1789,
+          "y": 0.225,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_japon_sofrasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3805,
+          "y": 0.4278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_japon_sofrasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.682,
+          "y": 0.2569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_japon_sofrasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2516,
+          "y": 0.7736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_japon_sofrasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5094,
+          "y": 0.7014,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_japon_sofrasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7516,
+          "y": 0.7944,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_japon_sofrasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kagit_semsiye_atolyesi",
+      "mode": "hidden_object",
+      "title": "Kâğıt Şemsiye Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kagit_semsiye_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2359,
+          "y": 0.2681,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kagit_semsiye_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3836,
+          "y": 0.2875,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kagit_semsiye_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6953,
+          "y": 0.2667,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kagit_semsiye_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1547,
+          "y": 0.8097,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kagit_semsiye_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.6039,
+          "y": 0.6736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kagit_semsiye_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.725,
+          "y": 0.8139,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kagit_semsiye_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kapadokya_terasi",
+      "mode": "hidden_object",
+      "title": "Kapadokya Terası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kapadokya_terasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3125,
+          "y": 0.4236,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kapadokya_terasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4773,
+          "y": 0.4278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kapadokya_terasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kapadokya_terasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2883,
+          "y": 0.6194,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kapadokya_terasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5945,
+          "y": 0.7167,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kapadokya_terasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.725,
+          "y": 0.7806,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kapadokya_terasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kayak_evi_verandasi",
+      "mode": "hidden_object",
+      "title": "Kayak Evi Verandası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kayak_evi_verandasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2367,
+          "y": 0.2819,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kayak_evi_verandasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4344,
+          "y": 0.4542,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kayak_evi_verandasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8234,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kayak_evi_verandasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.318,
+          "y": 0.7611,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kayak_evi_verandasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.457,
+          "y": 0.6042,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kayak_evi_verandasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7508,
+          "y": 0.7236,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kayak_evi_verandasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kelebek_serasi",
+      "mode": "hidden_object",
+      "title": "Kelebek Serası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kelebek_serasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2602,
+          "y": 0.2125,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kelebek_serasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.6055,
+          "y": 0.3306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kelebek_serasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8359,
+          "y": 0.1514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kelebek_serasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3023,
+          "y": 0.5847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kelebek_serasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4867,
+          "y": 0.675,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kelebek_serasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.85,
+          "y": 0.7736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kelebek_serasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kis_pazari",
+      "mode": "hidden_object",
+      "title": "Kış Pazarı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kis_pazari_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3164,
+          "y": 0.4306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kis_pazari_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4,
+          "y": 0.3514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kis_pazari_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6875,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kis_pazari_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2727,
+          "y": 0.6389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kis_pazari_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4156,
+          "y": 0.8,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kis_pazari_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8656,
+          "y": 0.6667,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kis_pazari_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_klasik_oyun_masasi",
+      "mode": "hidden_object",
+      "title": "Klasik Oyun Masası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_klasik_oyun_masasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3117,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_klasik_oyun_masasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3914,
+          "y": 0.4097,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_klasik_oyun_masasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6555,
+          "y": 0.4528,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_klasik_oyun_masasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1984,
+          "y": 0.5417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_klasik_oyun_masasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4414,
+          "y": 0.6153,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_klasik_oyun_masasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6648,
+          "y": 0.6069,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_klasik_oyun_masasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_koy_kileri",
+      "mode": "hidden_object",
+      "title": "Köy Kileri",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_koy_kileri_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2945,
+          "y": 0.4194,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_koy_kileri_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5055,
+          "y": 0.4319,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_koy_kileri_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.4347,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_koy_kileri_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3039,
+          "y": 0.7264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_koy_kileri_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.6188,
+          "y": 0.7917,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_koy_kileri_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6766,
+          "y": 0.8167,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_koy_kileri_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kukla_atolyesi",
+      "mode": "hidden_object",
+      "title": "Kukla Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kukla_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3445,
+          "y": 0.3861,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kukla_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4062,
+          "y": 0.4153,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kukla_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6602,
+          "y": 0.3833,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kukla_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.268,
+          "y": 0.6208,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kukla_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.425,
+          "y": 0.6806,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kukla_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.682,
+          "y": 0.7778,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kukla_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kuru_cicek_atolyesi",
+      "mode": "hidden_object",
+      "title": "Kuru Çiçek Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kuru_cicek_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2469,
+          "y": 0.3167,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuru_cicek_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4664,
+          "y": 0.3583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuru_cicek_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7039,
+          "y": 0.2417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuru_cicek_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3234,
+          "y": 0.7014,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuru_cicek_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.418,
+          "y": 0.6514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuru_cicek_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6937,
+          "y": 0.8583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuru_cicek_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kuyumcu_tezgahi",
+      "mode": "hidden_object",
+      "title": "Kuyumcu Tezgâhı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kuyumcu_tezgahi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2141,
+          "y": 0.425,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuyumcu_tezgahi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4781,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuyumcu_tezgahi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7047,
+          "y": 0.2736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuyumcu_tezgahi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3094,
+          "y": 0.6611,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuyumcu_tezgahi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5492,
+          "y": 0.5903,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuyumcu_tezgahi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6789,
+          "y": 0.6875,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuyumcu_tezgahi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_kuzey_isiklari_iglo",
+      "mode": "hidden_object",
+      "title": "Kuzey Işıkları İglosu",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_kuzey_isiklari_iglo_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2359,
+          "y": 0.4014,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuzey_isiklari_iglo_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3797,
+          "y": 0.4292,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuzey_isiklari_iglo_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.3361,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuzey_isiklari_iglo_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3117,
+          "y": 0.7847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuzey_isiklari_iglo_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5641,
+          "y": 0.7264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuzey_isiklari_iglo_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7281,
+          "y": 0.5847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_kuzey_isiklari_iglo_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_limonata_standi",
+      "mode": "hidden_object",
+      "title": "Limonata Standı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_limonata_standi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1437,
+          "y": 0.1389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_limonata_standi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4055,
+          "y": 0.1472,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_limonata_standi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8562,
+          "y": 0.1708,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_limonata_standi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3195,
+          "y": 0.7444,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_limonata_standi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5062,
+          "y": 0.7903,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_limonata_standi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6508,
+          "y": 0.6056,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_limonata_standi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_makarna_mutfagi",
+      "mode": "hidden_object",
+      "title": "Taze Makarna Mutfağı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_makarna_mutfagi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2391,
+          "y": 0.3847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_makarna_mutfagi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4453,
+          "y": 0.2222,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_makarna_mutfagi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7352,
+          "y": 0.2028,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_makarna_mutfagi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1641,
+          "y": 0.6514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_makarna_mutfagi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.3852,
+          "y": 0.6569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_makarna_mutfagi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7414,
+          "y": 0.6903,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_makarna_mutfagi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_meksika_avlusu",
+      "mode": "hidden_object",
+      "title": "Meksika Avlusu",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_meksika_avlusu_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2391,
+          "y": 0.4306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_meksika_avlusu_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4562,
+          "y": 0.2764,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_meksika_avlusu_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.1542,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_meksika_avlusu_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3312,
+          "y": 0.7958,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_meksika_avlusu_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4031,
+          "y": 0.5472,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_meksika_avlusu_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6508,
+          "y": 0.7639,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_meksika_avlusu_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_mercan_resifi",
+      "mode": "hidden_object",
+      "title": "Mercan Resifi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_mercan_resifi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3438,
+          "y": 0.3653,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mercan_resifi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4172,
+          "y": 0.3639,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mercan_resifi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mercan_resifi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2922,
+          "y": 0.5569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mercan_resifi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5219,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mercan_resifi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7484,
+          "y": 0.5708,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mercan_resifi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_mimari_maket_studyosu",
+      "mode": "hidden_object",
+      "title": "Mimari Maket Stüdyosu",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_mimari_maket_studyosu_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3195,
+          "y": 0.4556,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mimari_maket_studyosu_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3852,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mimari_maket_studyosu_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8672,
+          "y": 0.2694,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mimari_maket_studyosu_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1227,
+          "y": 0.7944,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mimari_maket_studyosu_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4117,
+          "y": 0.6764,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mimari_maket_studyosu_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7063,
+          "y": 0.5847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mimari_maket_studyosu_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_mineral_masasi",
+      "mode": "hidden_object",
+      "title": "Mineral Koleksiyon Masası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_mineral_masasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2727,
+          "y": 0.3347,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mineral_masasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.568,
+          "y": 0.4,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mineral_masasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.825,
+          "y": 0.1903,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mineral_masasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2641,
+          "y": 0.575,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mineral_masasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5391,
+          "y": 0.6486,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mineral_masasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7594,
+          "y": 0.8306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_mineral_masasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_minyatur_demiryolu",
+      "mode": "hidden_object",
+      "title": "Minyatür Demiryolu",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_minyatur_demiryolu_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1258,
+          "y": 0.3472,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_demiryolu_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.575,
+          "y": 0.4431,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_demiryolu_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6711,
+          "y": 0.4347,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_demiryolu_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2609,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_demiryolu_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.6102,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_demiryolu_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.6056,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_demiryolu_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_minyatur_diorama",
+      "mode": "hidden_object",
+      "title": "Minyatür Diorama",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_minyatur_diorama_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3336,
+          "y": 0.3736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_diorama_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.582,
+          "y": 0.35,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_diorama_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6523,
+          "y": 0.3958,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_diorama_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2484,
+          "y": 0.5597,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_diorama_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5523,
+          "y": 0.6014,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_diorama_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6594,
+          "y": 0.6958,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_diorama_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_minyatur_ev_kesiti",
+      "mode": "hidden_object",
+      "title": "Minyatür Ev Kesiti",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_minyatur_ev_kesiti_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2781,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_ev_kesiti_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4023,
+          "y": 0.2417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_ev_kesiti_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7297,
+          "y": 0.3417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_ev_kesiti_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2805,
+          "y": 0.8,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_ev_kesiti_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.45,
+          "y": 0.6847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_ev_kesiti_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7117,
+          "y": 0.5806,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_minyatur_ev_kesiti_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_modern_tatli_bari",
+      "mode": "hidden_object",
+      "title": "Modern Tatlı Barı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_modern_tatli_bari_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2406,
+          "y": 0.1444,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_modern_tatli_bari_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5203,
+          "y": 0.3306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_modern_tatli_bari_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7063,
+          "y": 0.4514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_modern_tatli_bari_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2289,
+          "y": 0.7514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_modern_tatli_bari_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.3875,
+          "y": 0.8014,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_modern_tatli_bari_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7164,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_modern_tatli_bari_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_muzik_kutusu_atolyesi",
+      "mode": "hidden_object",
+      "title": "Müzik Kutusu Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_muzik_kutusu_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.343,
+          "y": 0.4375,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_kutusu_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4383,
+          "y": 0.4056,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_kutusu_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7063,
+          "y": 0.2292,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_kutusu_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2938,
+          "y": 0.6333,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_kutusu_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4734,
+          "y": 0.5653,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_kutusu_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.7264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_kutusu_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_muzik_studyosu",
+      "mode": "hidden_object",
+      "title": "Müzik Stüdyosu",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_muzik_studyosu_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.257,
+          "y": 0.4458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_studyosu_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3953,
+          "y": 0.4306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_studyosu_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7492,
+          "y": 0.4014,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_studyosu_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1828,
+          "y": 0.7681,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_studyosu_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.393,
+          "y": 0.5944,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_studyosu_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.8458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_muzik_studyosu_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_nakis_masasi",
+      "mode": "hidden_object",
+      "title": "Nakış Masası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_nakis_masasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2875,
+          "y": 0.4361,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_nakis_masasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5789,
+          "y": 0.3944,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_nakis_masasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6562,
+          "y": 0.1986,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_nakis_masasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3336,
+          "y": 0.6861,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_nakis_masasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5344,
+          "y": 0.8125,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_nakis_masasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7289,
+          "y": 0.5458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_nakis_masasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_norvec_balikci_kulubesi",
+      "mode": "hidden_object",
+      "title": "Norveç Balıkçı Kulübesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_norvec_balikci_kulubesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3477,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_norvec_balikci_kulubesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4031,
+          "y": 0.4347,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_norvec_balikci_kulubesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7656,
+          "y": 0.325,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_norvec_balikci_kulubesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3492,
+          "y": 0.5764,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_norvec_balikci_kulubesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4508,
+          "y": 0.6889,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_norvec_balikci_kulubesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6617,
+          "y": 0.6667,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_norvec_balikci_kulubesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_optik_bilim_masasi",
+      "mode": "hidden_object",
+      "title": "Optik Bilim Masası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_optik_bilim_masasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3094,
+          "y": 0.3194,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_optik_bilim_masasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.518,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_optik_bilim_masasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6687,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_optik_bilim_masasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3234,
+          "y": 0.5931,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_optik_bilim_masasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4195,
+          "y": 0.7847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_optik_bilim_masasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7953,
+          "y": 0.6125,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_optik_bilim_masasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_origami_kagit_atolyesi",
+      "mode": "hidden_object",
+      "title": "Origami Kâğıt Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_origami_kagit_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3445,
+          "y": 0.4458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_origami_kagit_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.6156,
+          "y": 0.4417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_origami_kagit_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6813,
+          "y": 0.4486,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_origami_kagit_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1945,
+          "y": 0.7181,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_origami_kagit_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4547,
+          "y": 0.7236,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_origami_kagit_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6789,
+          "y": 0.6833,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_origami_kagit_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_orman_tabani",
+      "mode": "hidden_object",
+      "title": "Orman Tabanı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_orman_tabani_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2336,
+          "y": 0.4403,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_orman_tabani_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.382,
+          "y": 0.4278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_orman_tabani_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.65,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_orman_tabani_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3047,
+          "y": 0.6903,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_orman_tabani_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5336,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_orman_tabani_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7422,
+          "y": 0.6556,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_orman_tabani_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_panoramik_tren",
+      "mode": "hidden_object",
+      "title": "Panoramik Tren",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_panoramik_tren_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2492,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_panoramik_tren_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5984,
+          "y": 0.3583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_panoramik_tren_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7461,
+          "y": 0.3125,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_panoramik_tren_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1211,
+          "y": 0.6694,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_panoramik_tren_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4617,
+          "y": 0.7944,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_panoramik_tren_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.7417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_panoramik_tren_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_parfumeri_studyosu",
+      "mode": "hidden_object",
+      "title": "Parfümeri Stüdyosu",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_parfumeri_studyosu_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3086,
+          "y": 0.4569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_parfumeri_studyosu_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4516,
+          "y": 0.4458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_parfumeri_studyosu_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7891,
+          "y": 0.4556,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_parfumeri_studyosu_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3438,
+          "y": 0.7431,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_parfumeri_studyosu_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4523,
+          "y": 0.7306,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_parfumeri_studyosu_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8133,
+          "y": 0.6653,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_parfumeri_studyosu_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_pul_koleksiyon_masasi",
+      "mode": "hidden_object",
+      "title": "Pul Koleksiyon Masası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_pul_koleksiyon_masasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2023,
+          "y": 0.3681,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_pul_koleksiyon_masasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5234,
+          "y": 0.2083,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_pul_koleksiyon_masasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7031,
+          "y": 0.425,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_pul_koleksiyon_masasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2852,
+          "y": 0.8583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_pul_koleksiyon_masasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5695,
+          "y": 0.6069,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_pul_koleksiyon_masasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6695,
+          "y": 0.6278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_pul_koleksiyon_masasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_robotik_atolyesi",
+      "mode": "hidden_object",
+      "title": "Robotik Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_robotik_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3492,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_robotik_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5273,
+          "y": 0.3833,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_robotik_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6633,
+          "y": 0.4278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_robotik_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2039,
+          "y": 0.8264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_robotik_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.382,
+          "y": 0.6958,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_robotik_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8711,
+          "y": 0.6208,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_robotik_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_sahil_kulubesi",
+      "mode": "hidden_object",
+      "title": "Sahil Kulübesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_sahil_kulubesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2234,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sahil_kulubesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5188,
+          "y": 0.2736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sahil_kulubesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6711,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sahil_kulubesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2547,
+          "y": 0.7181,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sahil_kulubesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4867,
+          "y": 0.6847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sahil_kulubesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7695,
+          "y": 0.8278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sahil_kulubesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_semsiye_butigi",
+      "mode": "hidden_object",
+      "title": "Şemsiye Butiği",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_semsiye_butigi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.307,
+          "y": 0.3736,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_semsiye_butigi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4531,
+          "y": 0.3986,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_semsiye_butigi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7211,
+          "y": 0.3597,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_semsiye_butigi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2492,
+          "y": 0.5611,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_semsiye_butigi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4078,
+          "y": 0.5417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_semsiye_butigi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6977,
+          "y": 0.6111,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_semsiye_butigi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_sonbahar_hasat_verandasi",
+      "mode": "hidden_object",
+      "title": "Sonbahar Hasat Verandası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_sonbahar_hasat_verandasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1984,
+          "y": 0.4458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sonbahar_hasat_verandasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4477,
+          "y": 0.3514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sonbahar_hasat_verandasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7148,
+          "y": 0.45,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sonbahar_hasat_verandasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2734,
+          "y": 0.5847,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sonbahar_hasat_verandasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4898,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sonbahar_hasat_verandasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7266,
+          "y": 0.6125,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sonbahar_hasat_verandasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_sualti_salonu",
+      "mode": "hidden_object",
+      "title": "Sualtı Gözlem Salonu",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_sualti_salonu_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3438,
+          "y": 0.1403,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sualti_salonu_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5492,
+          "y": 0.1389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sualti_salonu_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8867,
+          "y": 0.3833,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sualti_salonu_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2898,
+          "y": 0.6069,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sualti_salonu_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5664,
+          "y": 0.7278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sualti_salonu_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7484,
+          "y": 0.7153,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_sualti_salonu_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_suluboya_masasi",
+      "mode": "hidden_object",
+      "title": "Suluboya Masası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_suluboya_masasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1945,
+          "y": 0.3458,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_suluboya_masasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.6188,
+          "y": 0.4528,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_suluboya_masasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6508,
+          "y": 0.4278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_suluboya_masasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3398,
+          "y": 0.7,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_suluboya_masasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5672,
+          "y": 0.6722,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_suluboya_masasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7539,
+          "y": 0.5833,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_suluboya_masasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_tasarim_malzemeleri",
+      "mode": "hidden_object",
+      "title": "Tasarım Malzemeleri",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_tasarim_malzemeleri_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3414,
+          "y": 0.3417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tasarim_malzemeleri_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4945,
+          "y": 0.1472,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tasarim_malzemeleri_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8781,
+          "y": 0.425,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tasarim_malzemeleri_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2859,
+          "y": 0.7556,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tasarim_malzemeleri_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5289,
+          "y": 0.7681,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tasarim_malzemeleri_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.8773,
+          "y": 0.5417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tasarim_malzemeleri_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_teraryum_galerisi",
+      "mode": "hidden_object",
+      "title": "Teraryum Galerisi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_teraryum_galerisi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2742,
+          "y": 0.3389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_teraryum_galerisi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5062,
+          "y": 0.4556,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_teraryum_galerisi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.7063,
+          "y": 0.3944,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_teraryum_galerisi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2938,
+          "y": 0.8236,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_teraryum_galerisi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4023,
+          "y": 0.6125,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_teraryum_galerisi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.6111,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_teraryum_galerisi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_tiyatro_kostum_odasi",
+      "mode": "hidden_object",
+      "title": "Tiyatro Kostüm Odası",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_tiyatro_kostum_odasi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.2859,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tiyatro_kostum_odasi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5484,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tiyatro_kostum_odasi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6711,
+          "y": 0.3889,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tiyatro_kostum_odasi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2875,
+          "y": 0.7472,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tiyatro_kostum_odasi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4234,
+          "y": 0.6153,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tiyatro_kostum_odasi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.65,
+          "y": 0.8528,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tiyatro_kostum_odasi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_tropik_sahil_kulubesi",
+      "mode": "hidden_object",
+      "title": "Tropik Sahil Kulübesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_tropik_sahil_kulubesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1734,
+          "y": 0.1389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tropik_sahil_kulubesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3945,
+          "y": 0.1431,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tropik_sahil_kulubesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8891,
+          "y": 0.2944,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tropik_sahil_kulubesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3297,
+          "y": 0.6597,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tropik_sahil_kulubesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4047,
+          "y": 0.7819,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tropik_sahil_kulubesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7258,
+          "y": 0.6,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_tropik_sahil_kulubesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_ucurtma_atolyesi",
+      "mode": "hidden_object",
+      "title": "Uçurtma Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_ucurtma_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.1633,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ucurtma_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.5266,
+          "y": 0.4569,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ucurtma_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8414,
+          "y": 0.3264,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ucurtma_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.1727,
+          "y": 0.7722,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ucurtma_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4094,
+          "y": 0.575,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ucurtma_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7047,
+          "y": 0.5389,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_ucurtma_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_venedik_tekne_atolyesi",
+      "mode": "hidden_object",
+      "title": "Venedik Tekne Atölyesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_venedik_tekne_atolyesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3367,
+          "y": 0.3486,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_venedik_tekne_atolyesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.4477,
+          "y": 0.2514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_venedik_tekne_atolyesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6914,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_venedik_tekne_atolyesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2703,
+          "y": 0.6917,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_venedik_tekne_atolyesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.4969,
+          "y": 0.6764,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_venedik_tekne_atolyesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7172,
+          "y": 0.6764,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_venedik_tekne_atolyesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_yelkenli_guvertesi",
+      "mode": "hidden_object",
+      "title": "Yelkenli Güvertesi",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_yelkenli_guvertesi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3453,
+          "y": 0.3625,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yelkenli_guvertesi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.3945,
+          "y": 0.3583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yelkenli_guvertesi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.6766,
+          "y": 0.4583,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yelkenli_guvertesi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.3484,
+          "y": 0.8278,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yelkenli_guvertesi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.5984,
+          "y": 0.7125,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yelkenli_guvertesi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.6914,
+          "y": 0.6403,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yelkenli_guvertesi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_hidden_yuzen_kanal_carsisi",
+      "mode": "hidden_object",
+      "title": "Yüzen Kanal Çarşısı",
+      "subtitle": "6 gerçek fotoğraf kesitini bul",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "threeStarSeconds": 55,
+      "twoStarSeconds": 95,
+      "imageA": "scenes/hidden_yuzen_kanal_carsisi_a.jpg",
+      "targets": [
+        {
+          "id": "h1",
+          "label": "Detay 1",
+          "x": 0.3117,
+          "y": 0.4236,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yuzen_kanal_carsisi_1.jpg"
+        },
+        {
+          "id": "h2",
+          "label": "Detay 2",
+          "x": 0.507,
+          "y": 0.4528,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yuzen_kanal_carsisi_2.jpg"
+        },
+        {
+          "id": "h3",
+          "label": "Detay 3",
+          "x": 0.8148,
+          "y": 0.2417,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yuzen_kanal_carsisi_3.jpg"
+        },
+        {
+          "id": "h4",
+          "label": "Detay 4",
+          "x": 0.2609,
+          "y": 0.6514,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yuzen_kanal_carsisi_4.jpg"
+        },
+        {
+          "id": "h5",
+          "label": "Detay 5",
+          "x": 0.532,
+          "y": 0.6764,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yuzen_kanal_carsisi_5.jpg"
+        },
+        {
+          "id": "h6",
+          "label": "Detay 6",
+          "x": 0.7414,
+          "y": 0.6681,
+          "radius": 0.075,
+          "iconPath": "scenes/crop_hidden_yuzen_kanal_carsisi_6.jpg"
+        }
+      ]
+    }
+  ]
 }
