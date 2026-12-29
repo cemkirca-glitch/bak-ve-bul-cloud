@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-29T18:24:48Z",
+  "updatedAt": "2026-12-29T19:39:51Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
@@ -5321,6 +5321,59 @@
           "y": 0.7073,
           "radius": 0.095,
           "layerPath": "scenes/layer_diff_italyan_pizza_mutfagi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_norvec_balikci_kulubesi",
+      "mode": "spot_difference",
+      "theme": "mediterranean_coast",
+      "title": "Kuzey Fiyordu Kulübesi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/norvec_balikci_kulubesi_a.jpg",
+      "imageB": "scenes/norvec_balikci_kulubesi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Sarı Çizme",
+          "x": 0.293,
+          "y": 0.875,
+          "radius": 0.072,
+          "layerPath": "scenes/layer_diff_norvec_balikci_kulubesi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Deniz Feneri",
+          "x": 0.4671,
+          "y": 0.6453,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_norvec_balikci_kulubesi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Mavi Demlik",
+          "x": 0.5629,
+          "y": 0.634,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_norvec_balikci_kulubesi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Hasır Sepet",
+          "x": 0.6653,
+          "y": 0.7084,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_norvec_balikci_kulubesi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Örgü Kazak",
+          "x": 0.4071,
+          "y": 0.7736,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_norvec_balikci_kulubesi_5.webp"
         }
       ]
     }
