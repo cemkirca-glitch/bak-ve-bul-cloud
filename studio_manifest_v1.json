@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-28T20:48:10Z",
+  "updatedAt": "2026-12-29T05:28:35Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
@@ -4579,6 +4579,112 @@
           "y": 0.6681,
           "radius": 0.075,
           "iconPath": "scenes/crop_hidden_yuzen_kanal_carsisi_6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cloud_akdeniz_avlusu",
+      "mode": "spot_difference",
+      "theme": "mediterranean_harbor",
+      "title": "Akdeniz Avlusu",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/akdeniz_avlusu_a.jpg",
+      "imageB": "scenes/akdeniz_avlusu_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Masa Tabağı",
+          "x": 0.3393,
+          "y": 0.822,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Zemin Kilimi",
+          "x": 0.7336,
+          "y": 0.8054,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Koltuk Yastığı",
+          "x": 0.3649,
+          "y": 0.6174,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Sol Toprak Saksı",
+          "x": 0.241,
+          "y": 0.6993,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Sağ Toprak Saksı",
+          "x": 0.658,
+          "y": 0.6058,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_akdeniz_avlusu_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_bookshop_01_a",
+      "mode": "spot_difference",
+      "theme": "vintage_library",
+      "title": "Antik Kitapçı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "imageA": "scenes/bookshop_01_a_a.jpg",
+      "imageB": "scenes/bookshop_01_a_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Masa Dosyası",
+          "x": 0.6972,
+          "y": 0.8363,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_bookshop_01_a_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Pencere Kitabı",
+          "x": 0.08,
+          "y": 0.44,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bookshop_01_a_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Masa Saati",
+          "x": 0.8487,
+          "y": 0.7123,
+          "radius": 0.083,
+          "layerPath": "scenes/layer_diff_bookshop_01_a_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Orta Tablo",
+          "x": 0.7647,
+          "y": 0.3591,
+          "radius": 0.078,
+          "layerPath": "scenes/layer_diff_bookshop_01_a_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Sol Tablo",
+          "x": 0.52,
+          "y": 0.341,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bookshop_01_a_5.webp"
         }
       ]
     }
