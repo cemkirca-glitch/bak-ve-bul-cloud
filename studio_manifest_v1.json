@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-29T08:19:24Z",
+  "updatedAt": "2026-12-29T18:24:48Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
@@ -4632,6 +4632,695 @@
           "y": 0.6058,
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_akdeniz_avlusu_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_bakirci_dukkani",
+      "mode": "spot_difference",
+      "theme": "antique_bazaar",
+      "title": "Bakırcı Dükkanı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/bakirci_dukkani_a.jpg",
+      "imageB": "scenes/bakirci_dukkani_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Kobalt Mavi Tepsi",
+          "x": 0.5112,
+          "y": 0.4832,
+          "radius": 0.08,
+          "layerPath": "scenes/layer_diff_bakirci_dukkani_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kızıl Emaye Tencere",
+          "x": 0.2959,
+          "y": 0.8494,
+          "radius": 0.082,
+          "layerPath": "scenes/layer_diff_bakirci_dukkani_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Turkuaz Emaye Çaydanlık",
+          "x": 0.6498,
+          "y": 0.2821,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bakirci_dukkani_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Zümrüt Yeşil Çaydanlık",
+          "x": 0.3849,
+          "y": 0.2525,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bakirci_dukkani_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Ahşap Tokmak",
+          "x": 0.4652,
+          "y": 0.7319,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_bakirci_dukkani_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_antikaci_vitrini",
+      "mode": "spot_difference",
+      "theme": "antique_bazaar",
+      "title": "Antikacı Vitrini",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "imageA": "scenes/antikaci_vitrini_a.jpg",
+      "imageB": "scenes/antikaci_vitrini_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Kızıl İznik Tabak",
+          "x": 0.4258,
+          "y": 0.2328,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_antikaci_vitrini_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kobalt Mavi Cezve",
+          "x": 0.2602,
+          "y": 0.8594,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_antikaci_vitrini_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Zümrüt Kadife Tepsi",
+          "x": 0.4515,
+          "y": 0.5055,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_antikaci_vitrini_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Sarı Porselen Fincanlar",
+          "x": 0.7797,
+          "y": 0.7013,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_antikaci_vitrini_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Antika Anahtarlar",
+          "x": 0.6922,
+          "y": 0.8409,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_antikaci_vitrini_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_koy_kileri",
+      "mode": "spot_difference",
+      "theme": "warm_bakery",
+      "title": "Köy Kileri",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/koy_kileri_a.jpg",
+      "imageB": "scenes/koy_kileri_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Kurutulmuş Biber Demeti",
+          "x": 0.4132,
+          "y": 0.1884,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_koy_kileri_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Üçgen Peynir Dilimi",
+          "x": 0.5145,
+          "y": 0.7525,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_koy_kileri_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Küçük Ahşap Fıçı",
+          "x": 0.8049,
+          "y": 0.5387,
+          "radius": 0.074,
+          "layerPath": "scenes/layer_diff_koy_kileri_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Kareli Masa Bezi",
+          "x": 0.6739,
+          "y": 0.7982,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_koy_kileri_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Küçük Hasır Sepet",
+          "x": 0.3035,
+          "y": 0.398,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_koy_kileri_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_ikindi_cayi",
+      "mode": "spot_difference",
+      "theme": "warm_bakery",
+      "title": "İkindi Çayı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/ikindi_cayi_a.jpg",
+      "imageB": "scenes/ikindi_cayi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Oval Çiçek Tablosu",
+          "x": 0.7579,
+          "y": 0.125,
+          "radius": 0.09,
+          "layerPath": "scenes/layer_diff_ikindi_cayi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Üst Çay Fincanı",
+          "x": 0.2613,
+          "y": 0.6426,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_ikindi_cayi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Kayısı Reçeli",
+          "x": 0.5701,
+          "y": 0.7603,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_ikindi_cayi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Şampanya Gülleri",
+          "x": 0.6364,
+          "y": 0.4449,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_ikindi_cayi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Küçük Sütlük",
+          "x": 0.7014,
+          "y": 0.6986,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_ikindi_cayi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_kuyumcu_tezgahi",
+      "mode": "spot_difference",
+      "theme": "antique_bazaar",
+      "title": "Kuyumcu Tezgahı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/kuyumcu_tezgahi_a.jpg",
+      "imageB": "scenes/kuyumcu_tezgahi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Kıl Testeresi",
+          "x": 0.7531,
+          "y": 0.1584,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kuyumcu_tezgahi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Pirinç Büyüteç",
+          "x": 0.3685,
+          "y": 0.6706,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kuyumcu_tezgahi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Siyah Göz Lupu",
+          "x": 0.7353,
+          "y": 0.6752,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kuyumcu_tezgahi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Yakut Taşlar",
+          "x": 0.5705,
+          "y": 0.6684,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kuyumcu_tezgahi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Gümüş Kolye",
+          "x": 0.4641,
+          "y": 0.487,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kuyumcu_tezgahi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_gozlemevi_odasi",
+      "mode": "spot_difference",
+      "theme": "mystery_study",
+      "title": "Gözlemevi Odası",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/gozlemevi_odasi_a.jpg",
+      "imageB": "scenes/gozlemevi_odasi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Pencere Teleskopu",
+          "x": 0.2847,
+          "y": 0.5584,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_gozlemevi_odasi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Asılı Pirinç Sekstant",
+          "x": 0.6632,
+          "y": 0.3305,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_gozlemevi_odasi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Sol Kum Saati",
+          "x": 0.3117,
+          "y": 0.6857,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_gozlemevi_odasi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Yıldız Haritası Pusulası",
+          "x": 0.4547,
+          "y": 0.8261,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_gozlemevi_odasi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Antik Yerküre",
+          "x": 0.7185,
+          "y": 0.6144,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_gozlemevi_odasi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_muzik_studyosu",
+      "mode": "spot_difference",
+      "theme": "modern_studio",
+      "title": "Müzik Stüdyosu",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/muzik_studyosu_a.jpg",
+      "imageB": "scenes/muzik_studyosu_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Koyu Kahve Kupası",
+          "x": 0.2407,
+          "y": 0.7537,
+          "radius": 0.078,
+          "layerPath": "scenes/layer_diff_muzik_studyosu_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Mavi Tavşan Figürü",
+          "x": 0.392,
+          "y": 0.3465,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_muzik_studyosu_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Raf Figürleri",
+          "x": 0.7697,
+          "y": 0.304,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_muzik_studyosu_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Turuncu Masa Figürü",
+          "x": 0.6772,
+          "y": 0.6712,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_muzik_studyosu_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Siyah Stüdyo Kulaklığı",
+          "x": 0.73,
+          "y": 0.807,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_muzik_studyosu_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_eski_kitapci",
+      "mode": "spot_difference",
+      "theme": "cozy_library",
+      "title": "Eski Kitapçı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.3333,
+      "imageA": "scenes/eski_kitapci_a.jpg",
+      "imageB": "scenes/eski_kitapci_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Kehribar Banker Lambası",
+          "x": 0.2214,
+          "y": 0.2981,
+          "radius": 0.078,
+          "layerPath": "scenes/layer_diff_eski_kitapci_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Lacivert Masa Saati",
+          "x": 0.8115,
+          "y": 0.6963,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_eski_kitapci_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Küçük Ahşap Kutu",
+          "x": 0.7848,
+          "y": 0.4157,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_eski_kitapci_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Pirinç Büyüteç",
+          "x": 0.5367,
+          "y": 0.7745,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_eski_kitapci_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Antrasit Sukulent Saksısı",
+          "x": 0.7793,
+          "y": 0.602,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_eski_kitapci_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_kukla_atolyesi",
+      "mode": "spot_difference",
+      "theme": "antique_bazaar",
+      "title": "Kukla Atölyesi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/kukla_atolyesi_a.jpg",
+      "imageB": "scenes/kukla_atolyesi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Ahşap Baykuş Kuklası",
+          "x": 0.2808,
+          "y": 0.3852,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kukla_atolyesi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Zümrüt Sahne Perdesi",
+          "x": 0.5022,
+          "y": 0.5086,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kukla_atolyesi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Oyma Kukla Başı",
+          "x": 0.3279,
+          "y": 0.6944,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kukla_atolyesi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Fırça Bardağı",
+          "x": 0.7657,
+          "y": 0.6882,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kukla_atolyesi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Lacivert Kumaş Parçası",
+          "x": 0.1827,
+          "y": 0.753,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kukla_atolyesi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_japon_sofrasi",
+      "mode": "spot_difference",
+      "theme": "warm_bakery",
+      "title": "Japon Sofrası",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/japon_sofrasi_a.jpg",
+      "imageB": "scenes/japon_sofrasi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Bordo Furoshiki Paket",
+          "x": 0.2422,
+          "y": 0.2149,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_japon_sofrasi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Origami Turna Kuşu",
+          "x": 0.6322,
+          "y": 0.1688,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_japon_sofrasi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Soya Sosu Kasesi",
+          "x": 0.2998,
+          "y": 0.4294,
+          "radius": 0.09,
+          "layerPath": "scenes/layer_diff_japon_sofrasi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Kehribar Çay Kasesi",
+          "x": 0.3535,
+          "y": 0.8133,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_japon_sofrasi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Susam Sosu Kasesi",
+          "x": 0.6341,
+          "y": 0.4849,
+          "radius": 0.071,
+          "layerPath": "scenes/layer_diff_japon_sofrasi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_parfumeri_studyosu",
+      "mode": "spot_difference",
+      "theme": "botanical_atelier",
+      "title": "Parfümeri Stüdyosu",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/parfumeri_studyosu_a.jpg",
+      "imageB": "scenes/parfumeri_studyosu_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Asılı Lavanta Demeti",
+          "x": 0.8195,
+          "y": 0.333,
+          "radius": 0.081,
+          "layerPath": "scenes/layer_diff_parfumeri_studyosu_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kehribar Parfüm Şişesi",
+          "x": 0.567,
+          "y": 0.4528,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_parfumeri_studyosu_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Cam Pipet Standı",
+          "x": 0.3535,
+          "y": 0.6781,
+          "radius": 0.072,
+          "layerPath": "scenes/layer_diff_parfumeri_studyosu_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Altın Çiçek Yaprakları",
+          "x": 0.2644,
+          "y": 0.7968,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_parfumeri_studyosu_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Porselen Havan",
+          "x": 0.6902,
+          "y": 0.7673,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_parfumeri_studyosu_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_kapadokya_terasi",
+      "mode": "spot_difference",
+      "theme": "anatolian_view",
+      "title": "Kapadokya Terası",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/kapadokya_terasi_a.jpg",
+      "imageB": "scenes/kapadokya_terasi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Sıcak Hava Balonu",
+          "x": 0.4558,
+          "y": 0.1737,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kapadokya_terasi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Lacivert Kilim Yastık",
+          "x": 0.275,
+          "y": 0.575,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kapadokya_terasi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Sol Pirinç Fener",
+          "x": 0.455,
+          "y": 0.665,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kapadokya_terasi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Pirinç Dürbün",
+          "x": 0.61,
+          "y": 0.845,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kapadokya_terasi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Hasır Şapka",
+          "x": 0.7664,
+          "y": 0.7073,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kapadokya_terasi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_italyan_pizza_mutfagi",
+      "mode": "spot_difference",
+      "theme": "warm_bakery",
+      "title": "İtalyan Pizza Mutfağı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/italyan_pizza_mutfagi_a.jpg",
+      "imageB": "scenes/italyan_pizza_mutfagi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Metal Pizza Küreği",
+          "x": 0.2754,
+          "y": 0.3564,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_italyan_pizza_mutfagi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Sarımsak Örgüsü",
+          "x": 0.515,
+          "y": 0.215,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_italyan_pizza_mutfagi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Küçük Bakır İbrik",
+          "x": 0.6326,
+          "y": 0.5099,
+          "radius": 0.074,
+          "layerPath": "scenes/layer_diff_italyan_pizza_mutfagi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Hamur Kazıyıcı",
+          "x": 0.4925,
+          "y": 0.8371,
+          "radius": 0.077,
+          "layerPath": "scenes/layer_diff_italyan_pizza_mutfagi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Yeşil Biber Kasesi",
+          "x": 0.6682,
+          "y": 0.7073,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_italyan_pizza_mutfagi_5.webp"
         }
       ]
     }
