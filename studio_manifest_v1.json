@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-30T05:56:09Z",
+  "updatedAt": "2026-12-30T17:41:10Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
@@ -6493,6 +6493,281 @@
         }
       ],
       "pool": "spot"
+    },
+    {
+      "id": "cloud_mineral_masasi",
+      "mode": "spot_difference",
+      "pool": "solo",
+      "theme": "vintage_study",
+      "title": "Mineral Masası",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/mineral_masasi_a.jpg",
+      "imageB": "scenes/mineral_masasi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mavi Pencere Saksısı",
+          "x": 0.231,
+          "y": 0.3572,
+          "radius": 0.083,
+          "layerPath": "scenes/layer_diff_mineral_masasi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Sarı Akçaağaç Yaprağı",
+          "x": 0.4118,
+          "y": 0.4653,
+          "radius": 0.072,
+          "layerPath": "scenes/layer_diff_mineral_masasi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Kırmızı Mikroskop",
+          "x": 0.6361,
+          "y": 0.3816,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_mineral_masasi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Pirinç Cımbız",
+          "x": 0.3358,
+          "y": 0.7855,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_mineral_masasi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Turkuaz Akik Taşı",
+          "x": 0.6932,
+          "y": 0.8075,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_mineral_masasi_5.webp"
+        }
+      ],
+      "duelOnly": true
+    },
+    {
+      "id": "cloud_mimari_maket_studyosu",
+      "mode": "spot_difference",
+      "pool": "solo",
+      "theme": "vintage_study",
+      "title": "Mimari Maket Stüdyosu",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/mimari_maket_studyosu_a.jpg",
+      "imageB": "scenes/mimari_maket_studyosu_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mavi Lamba Başlığı",
+          "x": 0.6888,
+          "y": 0.3013,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_mimari_maket_studyosu_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kırmızı Akrilik Blok",
+          "x": 0.4669,
+          "y": 0.4236,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_mimari_maket_studyosu_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Yeşil Akrilik Küp",
+          "x": 0.4526,
+          "y": 0.6177,
+          "radius": 0.085,
+          "layerPath": "scenes/layer_diff_mimari_maket_studyosu_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Kırmızı Origami Kubbe",
+          "x": 0.7055,
+          "y": 0.7009,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_mimari_maket_studyosu_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Tel Kafes Küp",
+          "x": 0.2322,
+          "y": 0.7607,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_mimari_maket_studyosu_5.webp"
+        }
+      ],
+      "duelOnly": true
+    },
+    {
+      "id": "cloud_kis_pazari",
+      "mode": "spot_difference",
+      "pool": "studio_stream",
+      "theme": "antique_bazaar",
+      "title": "Kış Pazarı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/kis_pazari_a.jpg",
+      "imageB": "scenes/kis_pazari_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Yeşil Fındıkkıran Ceketi",
+          "x": 0.2839,
+          "y": 0.461,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kis_pazari_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Sallanan At",
+          "x": 0.4878,
+          "y": 0.3663,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kis_pazari_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Kırmızı Metal Çan",
+          "x": 0.3153,
+          "y": 0.7945,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kis_pazari_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Hardal Örgü Eldiven",
+          "x": 0.4584,
+          "y": 0.6881,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kis_pazari_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Mavi Sıcak Kupa",
+          "x": 0.7053,
+          "y": 0.7371,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kis_pazari_5.webp"
+        }
+      ],
+      "duelOnly": true
+    },
+    {
+      "id": "cloud_makarna_mutfagi",
+      "mode": "spot_difference",
+      "pool": "bot",
+      "theme": "bakery_sweets",
+      "title": "Makarna Mutfağı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/makarna_mutfagi_a.jpg",
+      "imageB": "scenes/makarna_mutfagi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Yeşil Üst Tencere",
+          "x": 0.5602,
+          "y": 0.2494,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_makarna_mutfagi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Sarı Kuru Biberler",
+          "x": 0.6917,
+          "y": 0.3986,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_makarna_mutfagi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Mavi Fesleğen Saksısı",
+          "x": 0.2693,
+          "y": 0.6311,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_makarna_mutfagi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Ön Makarna Yumağı",
+          "x": 0.4285,
+          "y": 0.7956,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_makarna_mutfagi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Kırmızı Sos Tenceresi",
+          "x": 0.6289,
+          "y": 0.6746,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_makarna_mutfagi_5.webp"
+        }
+      ],
+      "duelOnly": true
+    },
+    {
+      "id": "cloud_klasik_oyun_masasi",
+      "mode": "spot_difference",
+      "pool": "bot",
+      "theme": "vintage_study",
+      "title": "Klasik Oyun Masası",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/klasik_oyun_masasi_a.jpg",
+      "imageB": "scenes/klasik_oyun_masasi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Yeşil Lamba Başlığı",
+          "x": 0.3731,
+          "y": 0.413,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_klasik_oyun_masasi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Mavi Eğrelti Saksısı",
+          "x": 0.3041,
+          "y": 0.6045,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_klasik_oyun_masasi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Tekli Domino Taşı",
+          "x": 0.4643,
+          "y": 0.8258,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_klasik_oyun_masasi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Kırmızı Çay Fincanı",
+          "x": 0.7,
+          "y": 0.6317,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_klasik_oyun_masasi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Sarı Raf Kitapları",
+          "x": 0.5867,
+          "y": 0.2866,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_klasik_oyun_masasi_5.webp"
+        }
+      ],
+      "duelOnly": true
     }
   ]
 }
