@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-29T20:07:24Z",
+  "updatedAt": "2026-12-30T05:42:18Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
@@ -5904,6 +5904,377 @@
           "y": 0.4748,
           "radius": 0.095,
           "layerPath": "scenes/layer_diff_kayak_evi_verandasi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_fosil_calisma_odasi",
+      "mode": "spot_difference",
+      "theme": "vintage_study",
+      "title": "Fosil Çalışma Odası",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/fosil_calisma_odasi_a.jpg",
+      "imageB": "scenes/fosil_calisma_odasi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mavi Amonit",
+          "x": 0.3399,
+          "y": 0.5226,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_fosil_calisma_odasi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Yeşil Kehribar",
+          "x": 0.5587,
+          "y": 0.5041,
+          "radius": 0.089,
+          "layerPath": "scenes/layer_diff_fosil_calisma_odasi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Turkuaz Akik",
+          "x": 0.7278,
+          "y": 0.6807,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_fosil_calisma_odasi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Kırmızı Trilobit",
+          "x": 0.4045,
+          "y": 0.7261,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_fosil_calisma_odasi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Büyüteç",
+          "x": 0.6284,
+          "y": 0.8181,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_fosil_calisma_odasi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_baski_ciltleme_atolyesi",
+      "mode": "spot_difference",
+      "theme": "vintage_study",
+      "title": "Baskı ve Ciltleme Atölyesi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/baski_ciltleme_atolyesi_a.jpg",
+      "imageB": "scenes/baski_ciltleme_atolyesi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Sarı Masa Kitabı",
+          "x": 0.2172,
+          "y": 0.3769,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_baski_ciltleme_atolyesi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Yeşil Ciltli Kitaplar",
+          "x": 0.4976,
+          "y": 0.4812,
+          "radius": 0.075,
+          "layerPath": "scenes/layer_diff_baski_ciltleme_atolyesi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Kırmızı Demir Pres",
+          "x": 0.6239,
+          "y": 0.274,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_baski_ciltleme_atolyesi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Mavi Deri Defter",
+          "x": 0.4399,
+          "y": 0.7194,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_baski_ciltleme_atolyesi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Mühür Tepsisi",
+          "x": 0.6701,
+          "y": 0.6741,
+          "radius": 0.085,
+          "layerPath": "scenes/layer_diff_baski_ciltleme_atolyesi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_doga_yuruyusu_ekipmanlari",
+      "mode": "spot_difference",
+      "theme": "anatolian_view",
+      "title": "Doğa Yürüyüşü Ekipmanları",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/doga_yuruyusu_ekipmanlari_a.jpg",
+      "imageB": "scenes/doga_yuruyusu_ekipmanlari_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Yeşil Deri Defter",
+          "x": 0.5445,
+          "y": 0.5003,
+          "radius": 0.088,
+          "layerPath": "scenes/layer_diff_doga_yuruyusu_ekipmanlari_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kırmızı Halat",
+          "x": 0.7543,
+          "y": 0.4577,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_doga_yuruyusu_ekipmanlari_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Bitki Defteri",
+          "x": 0.4884,
+          "y": 0.7775,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_doga_yuruyusu_ekipmanlari_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Mavi Fener",
+          "x": 0.2688,
+          "y": 0.7705,
+          "radius": 0.094,
+          "layerPath": "scenes/layer_diff_doga_yuruyusu_ekipmanlari_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Sarı Dürbün",
+          "x": 0.5255,
+          "y": 0.2675,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_doga_yuruyusu_ekipmanlari_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_gol_karavani",
+      "mode": "spot_difference",
+      "theme": "anatolian_view",
+      "title": "Göl Karavanı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/gol_karavani_a.jpg",
+      "imageB": "scenes/gol_karavani_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mavi Perde",
+          "x": 0.2728,
+          "y": 0.3266,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_gol_karavani_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kırmızı Fener",
+          "x": 0.4467,
+          "y": 0.5726,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_gol_karavani_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Beyaz Kupa",
+          "x": 0.3479,
+          "y": 0.7116,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_gol_karavani_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Turkuaz Dürbün",
+          "x": 0.6691,
+          "y": 0.6414,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_gol_karavani_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Yeşil Gitar",
+          "x": 0.5195,
+          "y": 0.8441,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_gol_karavani_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_col_vahasi_cadiri",
+      "mode": "spot_difference",
+      "theme": "anatolian_view",
+      "title": "Çöl Vahası Çadırı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/col_vahasi_cadiri_a.jpg",
+      "imageB": "scenes/col_vahasi_cadiri_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mavi Teleskop",
+          "x": 0.3727,
+          "y": 0.473,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_col_vahasi_cadiri_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Çöl Gülü Tepsisi",
+          "x": 0.3138,
+          "y": 0.788,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_col_vahasi_cadiri_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Sarı Dürbün",
+          "x": 0.5427,
+          "y": 0.6105,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_col_vahasi_cadiri_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Kırmızı Battaniye",
+          "x": 0.79,
+          "y": 0.5186,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_col_vahasi_cadiri_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Yeşil Defter",
+          "x": 0.6693,
+          "y": 0.7684,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_col_vahasi_cadiri_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_ege_seramik_dukkani",
+      "mode": "spot_difference",
+      "theme": "mediterranean_coast",
+      "title": "Ege Seramik Dükkanı",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/ege_seramik_dukkani_a.jpg",
+      "imageB": "scenes/ege_seramik_dukkani_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Yeşil Panjur",
+          "x": 0.2981,
+          "y": 0.292,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_ege_seramik_dukkani_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Rüzgar Çanı",
+          "x": 0.5398,
+          "y": 0.258,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_ege_seramik_dukkani_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Kırmızı Kilim",
+          "x": 0.3595,
+          "y": 0.4615,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_ege_seramik_dukkani_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Sarı Sardunyalar",
+          "x": 0.3639,
+          "y": 0.7212,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_ege_seramik_dukkani_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Turkuaz Sepet",
+          "x": 0.7114,
+          "y": 0.802,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_ege_seramik_dukkani_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_bonsai_bahcesi",
+      "mode": "spot_difference",
+      "theme": "botanical_atelier",
+      "title": "Bonsai Bahçesi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/bonsai_bahcesi_a.jpg",
+      "imageB": "scenes/bonsai_bahcesi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mor Yosun Topu",
+          "x": 0.3108,
+          "y": 0.3006,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_bonsai_bahcesi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kırmızı Bonsai Saksısı",
+          "x": 0.3481,
+          "y": 0.7655,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_bonsai_bahcesi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Sarı Açelya Çiçekleri",
+          "x": 0.5193,
+          "y": 0.5574,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_bonsai_bahcesi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Ahşap Bonsai Tırmığı",
+          "x": 0.5534,
+          "y": 0.8286,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_bonsai_bahcesi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Mavi Küçük Saksı",
+          "x": 0.7291,
+          "y": 0.7145,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_bonsai_bahcesi_5.webp"
         }
       ]
     }
