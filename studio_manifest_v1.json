@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-30T05:42:18Z",
+  "updatedAt": "2026-12-30T05:56:09Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
@@ -6275,6 +6275,165 @@
           "y": 0.7145,
           "radius": 0.095,
           "layerPath": "scenes/layer_diff_bonsai_bahcesi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_havacilik_atolyesi",
+      "mode": "spot_difference",
+      "theme": "vintage_study",
+      "title": "Havacılık Atölyesi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/havacilik_atolyesi_a.jpg",
+      "imageB": "scenes/havacilik_atolyesi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Yeşil Balon",
+          "x": 0.3334,
+          "y": 0.4254,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_havacilik_atolyesi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kırmızı Balon",
+          "x": 0.6525,
+          "y": 0.3711,
+          "radius": 0.071,
+          "layerPath": "scenes/layer_diff_havacilik_atolyesi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Mavi Uçak Kanadı",
+          "x": 0.2899,
+          "y": 0.7218,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_havacilik_atolyesi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Sarı Pilot Kaskı",
+          "x": 0.654,
+          "y": 0.6604,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_havacilik_atolyesi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Pirinç Pusula",
+          "x": 0.4415,
+          "y": 0.7789,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_havacilik_atolyesi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_kagit_semsiye_atolyesi",
+      "mode": "spot_difference",
+      "theme": "botanical_atelier",
+      "title": "Kağıt Şemsiye Atölyesi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/kagit_semsiye_atolyesi_a.jpg",
+      "imageB": "scenes/kagit_semsiye_atolyesi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mavi Ahşap Sandık",
+          "x": 0.279,
+          "y": 0.6743,
+          "radius": 0.072,
+          "layerPath": "scenes/layer_diff_kagit_semsiye_atolyesi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Yeşil Asılı Şemsiye",
+          "x": 0.5418,
+          "y": 0.187,
+          "radius": 0.09,
+          "layerPath": "scenes/layer_diff_kagit_semsiye_atolyesi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Kırmızı Duvar Şemsiyesi",
+          "x": 0.7351,
+          "y": 0.346,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kagit_semsiye_atolyesi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Mor Yelpaze",
+          "x": 0.7424,
+          "y": 0.7802,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kagit_semsiye_atolyesi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Küçük Bambu Yelpaze",
+          "x": 0.4947,
+          "y": 0.6487,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kagit_semsiye_atolyesi_5.webp"
+        }
+      ]
+    },
+    {
+      "id": "cloud_ipek_dokuma_atolyesi",
+      "mode": "spot_difference",
+      "theme": "antique_bazaar",
+      "title": "İpek Dokuma Atölyesi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/ipek_dokuma_atolyesi_a.jpg",
+      "imageB": "scenes/ipek_dokuma_atolyesi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Kırmızı Hasır Sepet",
+          "x": 0.2969,
+          "y": 0.6001,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_ipek_dokuma_atolyesi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Mor İplik Çilesi",
+          "x": 0.5311,
+          "y": 0.7594,
+          "radius": 0.077,
+          "layerPath": "scenes/layer_diff_ipek_dokuma_atolyesi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Mavi Asılı İplik",
+          "x": 0.7648,
+          "y": 0.3223,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_ipek_dokuma_atolyesi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Yeşil Kulplu Sepet",
+          "x": 0.7792,
+          "y": 0.6023,
+          "radius": 0.078,
+          "layerPath": "scenes/layer_diff_ipek_dokuma_atolyesi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Ahşap Alet Kutusu",
+          "x": 0.71,
+          "y": 0.8101,
+          "radius": 0.075,
+          "layerPath": "scenes/layer_diff_ipek_dokuma_atolyesi_5.webp"
         }
       ]
     }
