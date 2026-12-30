@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "familySafeCertified": true,
   "safeForAllAges": true,
-  "updatedAt": "2026-12-30T17:41:10Z",
+  "updatedAt": "2026-12-30T17:58:41Z",
   "baseUrl": "https://cdn.jsdelivr.net/gh/cemkirca-glitch/bak-ve-bul-cloud@main/",
   "repo": "cemkirca-glitch/bak-ve-bul-cloud",
   "branch": "main",
@@ -6765,6 +6765,226 @@
           "y": 0.2866,
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_klasik_oyun_masasi_5.webp"
+        }
+      ],
+      "duelOnly": true
+    },
+    {
+      "id": "cloud_minyatur_demiryolu",
+      "mode": "spot_difference",
+      "pool": "solo",
+      "theme": "vintage_study",
+      "title": "Minyatür Demiryolu",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/minyatur_demiryolu_a.jpg",
+      "imageB": "scenes/minyatur_demiryolu_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mavi Lokomotif",
+          "x": 0.3689,
+          "y": 0.6192,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_minyatur_demiryolu_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Tezgahtaki Pense",
+          "x": 0.2839,
+          "y": 0.8014,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_minyatur_demiryolu_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Mor Tünel Çatısı",
+          "x": 0.4143,
+          "y": 0.4163,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_minyatur_demiryolu_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Kırmızı Nehir Çatısı",
+          "x": 0.6226,
+          "y": 0.4764,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_minyatur_demiryolu_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Sarı Çekmece Dolabı",
+          "x": 0.6035,
+          "y": 0.2716,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_minyatur_demiryolu_5.webp"
+        }
+      ],
+      "duelOnly": true
+    },
+    {
+      "id": "cloud_kuzey_isiklari_iglo",
+      "mode": "spot_difference",
+      "pool": "studio_stream",
+      "theme": "anatolian_view",
+      "title": "Kuzey Işıkları İglosu",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/kuzey_isiklari_iglo_a.jpg",
+      "imageB": "scenes/kuzey_isiklari_iglo_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Kırmızı Battaniye",
+          "x": 0.3241,
+          "y": 0.6911,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kuzey_isiklari_iglo_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Mavi Gaz Lambası",
+          "x": 0.5532,
+          "y": 0.7168,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_kuzey_isiklari_iglo_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Sarı Termos",
+          "x": 0.7665,
+          "y": 0.7974,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kuzey_isiklari_iglo_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Masa Üstü Dürbün",
+          "x": 0.4054,
+          "y": 0.8091,
+          "radius": 0.07,
+          "layerPath": "scenes/layer_diff_kuzey_isiklari_iglo_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Mor Kuzey Işığı",
+          "x": 0.7008,
+          "y": 0.2515,
+          "radius": 0.081,
+          "layerPath": "scenes/layer_diff_kuzey_isiklari_iglo_5.webp"
+        }
+      ],
+      "duelOnly": true
+    },
+    {
+      "id": "cloud_mercan_resifi",
+      "mode": "spot_difference",
+      "pool": "bot",
+      "theme": "mediterranean_coast",
+      "title": "Mercan Resifi",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/mercan_resifi_a.jpg",
+      "imageB": "scenes/mercan_resifi_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Kırmızı Sol Balık",
+          "x": 0.2768,
+          "y": 0.4352,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_mercan_resifi_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Sarı Sağ Balık",
+          "x": 0.6527,
+          "y": 0.3097,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_mercan_resifi_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Yeşil Orta Mercan",
+          "x": 0.5407,
+          "y": 0.5407,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_mercan_resifi_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Mor Deniz Şakayığı",
+          "x": 0.3806,
+          "y": 0.6466,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_mercan_resifi_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Mavi Beyin Mercanı",
+          "x": 0.7225,
+          "y": 0.7393,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_mercan_resifi_5.webp"
+        }
+      ],
+      "duelOnly": true
+    },
+    {
+      "id": "cloud_hidroponik_laboratuvar",
+      "mode": "spot_difference",
+      "pool": "studio_stream",
+      "theme": "botanical_atelier",
+      "title": "Hidroponik Laboratuvar",
+      "subtitle": "Stüdyo nesnelerindeki 5 gerçek farkı yakala",
+      "safeForAllAges": true,
+      "aspectRatio": 1.7778,
+      "imageA": "scenes/hidroponik_laboratuvar_a.jpg",
+      "imageB": "scenes/hidroponik_laboratuvar_b.jpg",
+      "targets": [
+        {
+          "id": "d1",
+          "label": "Mavi Sulama Kabı",
+          "x": 0.2499,
+          "y": 0.8101,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_hidroponik_laboratuvar_1.webp"
+        },
+        {
+          "id": "d2",
+          "label": "Kırmızı Sulama Kabı",
+          "x": 0.7437,
+          "y": 0.8116,
+          "radius": 0.078,
+          "layerPath": "scenes/layer_diff_hidroponik_laboratuvar_2.webp"
+        },
+        {
+          "id": "d3",
+          "label": "Mor Bitki Saksıları",
+          "x": 0.4987,
+          "y": 0.7328,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_hidroponik_laboratuvar_3.webp"
+        },
+        {
+          "id": "d4",
+          "label": "Sarı Kule Domatesleri",
+          "x": 0.6446,
+          "y": 0.526,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_hidroponik_laboratuvar_4.webp"
+        },
+        {
+          "id": "d5",
+          "label": "Kırmızı Kule Başlığı",
+          "x": 0.3563,
+          "y": 0.3802,
+          "radius": 0.095,
+          "layerPath": "scenes/layer_diff_hidroponik_laboratuvar_5.webp"
         }
       ],
       "duelOnly": true
