@@ -4686,7 +4686,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_bakirci_dukkani_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_antikaci_vitrini",
@@ -4792,7 +4793,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_koy_kileri_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_ikindi_cayi",
@@ -4898,7 +4900,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_kuyumcu_tezgahi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_gozlemevi_odasi",
@@ -5004,7 +5007,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_muzik_studyosu_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_eski_kitapci",
@@ -5110,7 +5114,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_kukla_atolyesi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_japon_sofrasi",
@@ -5216,7 +5221,8 @@
           "radius": 0.095,
           "layerPath": "scenes/layer_diff_parfumeri_studyosu_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_kapadokya_terasi",
@@ -5322,7 +5328,8 @@
           "radius": 0.095,
           "layerPath": "scenes/layer_diff_italyan_pizza_mutfagi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_norvec_balikci_kulubesi",
@@ -5428,7 +5435,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_deri_atolyesi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_limonata_standi",
@@ -5534,7 +5542,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_cati_bahcesi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_bahcivan_kulubesi",
@@ -5640,7 +5649,8 @@
           "radius": 0.095,
           "layerPath": "scenes/layer_diff_origami_kagit_atolyesi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_balmumu_mum_atolyesi",
@@ -5746,7 +5756,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_ebru_atolyesi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_fas_terasi",
@@ -5852,7 +5863,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_panoramik_tren_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_kayak_evi_verandasi",
@@ -5958,7 +5970,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_fosil_calisma_odasi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_baski_ciltleme_atolyesi",
@@ -6064,7 +6077,8 @@
           "radius": 0.095,
           "layerPath": "scenes/layer_diff_doga_yuruyusu_ekipmanlari_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_gol_karavani",
@@ -6170,7 +6184,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_col_vahasi_cadiri_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_ege_seramik_dukkani",
@@ -6276,7 +6291,8 @@
           "radius": 0.095,
           "layerPath": "scenes/layer_diff_bonsai_bahcesi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_havacilik_atolyesi",
@@ -6382,7 +6398,8 @@
           "radius": 0.07,
           "layerPath": "scenes/layer_diff_kagit_semsiye_atolyesi_5.webp"
         }
-      ]
+      ],
+      "duelOnly": true
     },
     {
       "id": "cloud_ipek_dokuma_atolyesi",
